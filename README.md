@@ -1,5 +1,7 @@
 # Meme 叙事雷达 / Meme Narrative Radar
 
+🌐 Language / 语言：[中文](./README.md) | [English](./README.en.md)
+
 > 给 meme 代币做「安全 + 叙事」双重核查的 Agent Skill——**先查这个币能不能卖，再查它讲的故事是不是真的。**
 
 ## 它是干什么的
