@@ -1,5 +1,9 @@
 # Meme Narrative Radar
 
+🌐 Language / 语言：[中文](./README.md) | [English](./README.en.md)
+
+📘 Product Intro: [中文介绍](./docs/product-introduction.zh.md) | [English Intro](./docs/product-introduction.en.md)
+
 > An agent skill for dual-purpose meme token checks — **first verify whether you can actually sell it, then whether its story is actually true.**
 
 ## What it does
