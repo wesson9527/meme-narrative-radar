@@ -19,7 +19,7 @@
 最常见的"貔貅"乌龙：用户 approve 到了错误合约。
 - 查看用户最近的 approve 交易，解码 spender 参数
 - 对比成功卖出交易中的 swap router 地址
-- 如果不一致 → 让用户重新 approve 到正确 router
+- 如果不一致，核实官方路由和授权代理机制，不直接要求新授权
 
 ### 2. 用内部交易验证 ETH 回流
 
@@ -27,8 +27,7 @@
 /api/v2/transactions/{tx_hash}/internal-transactions
 ```
 
-卖出成功 = 最后一笔内部交易是 pool/router → 用户，value > 0。
-如果内部交易显示 token 进了池子但 ETH 没有回到用户 → 真貔貅。
+核对交易回执、预期接收方、内部交易、ERC-20 转账及净余额变化。多跳或 WETH、稳定币结算可能没有 ETH 回流。单次成功不能证明其他普通用户也能退出。
 
 ### 3. 字节码快速扫描
 

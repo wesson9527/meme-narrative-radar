@@ -6,7 +6,11 @@
 
 > An agent skill for dual-purpose meme token checks — **first verify whether you can actually sell it, then whether its story is actually true.**
 
-## What it does
+## 1.2.0 launch and creator research
+
+Start with a project, a time window or a post. No CA required for announcements. [Research rules](references/radar.md) separate attribution, public identity, previous roles and measurable outcomes. JSON output is optional. Collection and dashboard services are separate.
+
+## Issued tokens
 
 Give it a meme token's contract address (CA) + chain, and it answers three questions:
 
@@ -22,7 +26,7 @@ Covers **Robinhood Chain / Base / BSC** (three EVM chains).
 
 - Verified or not, bytecode presence
 - Deployer, holder distribution, token transfers, balances
-- Honeypot detection (tokens go in, no ETH comes back = honeypot)
+- Honeypot detection (check the expected asset, recipient and net proceeds)
 - Mint backdoors, admin / upgrade permissions
 - Sell path: LP lock, reserves, fee recipient, exit entry points
 
