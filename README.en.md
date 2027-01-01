@@ -4,7 +4,7 @@
 
 📘 Product Intro: [中文介绍](./docs/product-introduction.zh.md) | [English Intro](./docs/product-introduction.en.md)
 
-> An agent skill for dual-purpose meme token checks — **first verify whether you can actually sell it, then whether its story is actually true.**
+> Turn launch and mint announcements on X into a research shortlist. Trace the original idea, verify the team’s track record and check onchain evidence. Each entry explains why it matters and what remains unconfirmed.
 
 ## 1.2.0 launch and creator research
 
@@ -75,10 +75,6 @@ Strictly separates five evidence tiers, never conflated:
 - No live trading execution
 - No shilling, no calls — evidence-backed assessment only
 - Reports "no such contract / no data" honestly rather than fabricating scores
-
-## Live deployment
-
-Deployed as the **OKX.AI agent "meme叙事侦探官" (#11021)**, 1 USDT per task, offering meme token safety + narrative quick-checks.
 
 ## Directory structure
 
